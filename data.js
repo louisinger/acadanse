@@ -19,6 +19,7 @@ const PROFS = {
 // tag : accroche (affichée en capitales) — intro : HTML (<strong> autorisé).
 // cards : [titre, texte] × 3 — note : texte sous la photo du professeur.
 // sessions : [intitulé, jour, horaire, professeur]
+// photos (facultatif) : { professeur: image } pour une photo de prof propre à ce cours.
 const COURSES = [
   { slug: 'classique', name: 'Danse Classique', short: 'Classique', kind: 'danse', pos: 35,
     tag: 'Élégance, technique, expression !',
@@ -62,8 +63,8 @@ const COURSES = [
     note: 'Au programme : échauffement, apprentissage de chorégraphies inspirées du cinéma indien et travail d’expression corporelle dans une ambiance festive et conviviale.',
     sessions: [
       ['Bollywood Enfants', 'Jeudi', '17h00 – 18h00', 'Sabrina'],
-      ['Bollywood Débutants', 'Jeudi', '18h00 – 19h00', 'Sabrina'],
-      ['Bollywood Intermédiaires', 'Jeudi', '19h00 – 20h30', 'Sabrina'],
+      ['Bollywood Inter/Avancés', 'Jeudi', '18h00 – 19h30', 'Sabrina'],
+      ['Bollywood Débutants', 'Jeudi', '19h30 – 20h30', 'Sabrina'],
     ] },
   { slug: 'tahitienne', name: 'Danse Tahitienne', short: 'Tahitienne', kind: 'danse', pos: 26,
     tag: 'Rythme, grâce, évasion !',
@@ -262,6 +263,7 @@ const COURSES = [
       ['Dépassez-vous', 'Relevez de nouveaux défis, progressez à votre rythme et gagnez en confiance séance après séance.'],
     ],
     note: 'Au programme : échauffement, exercices de cardio, renforcement musculaire et travail de tonicité, avec des mouvements adaptés aux capacités de chacun dans une ambiance motivante et conviviale.',
+    photos: { Rania: 'prof-rania-fitness' },
     sessions: [['Fitness', 'Lundi', '18h30 – 19h30', 'Rania']] },
   { slug: 'renfo', name: 'Renforcement musculaire', short: 'Renforcement musculaire', kind: 'activite', pos: 50,
     tag: 'Force, tonicité, stabilité !',

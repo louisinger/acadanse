@@ -119,8 +119,8 @@ function carousel(root, { start = 0 } = {}) {
   update();
 }
 
-const profCard = (name, i) => PROFS[name]
-  ? `<figure class="prof"><img src="${img(PROFS[name])}" alt="${esc(name)}" loading="${i ? 'lazy' : 'eager'}"><figcaption>${esc(name)}</figcaption></figure>`
+const profCard = (name, i, photo = PROFS[name]) => photo
+  ? `<figure class="prof"><img src="${img(photo)}" alt="${esc(name)}" loading="${i ? 'lazy' : 'eager'}"><figcaption>${esc(name)}</figcaption></figure>`
   : `<figure class="prof prof-empty"><div><img src="assets/img/logo.webp" alt="" loading="lazy"></div><figcaption>${esc(name)}</figcaption></figure>`;
 
 const sessionCard = ([title, day, time, prof], showTitle = true) => `
@@ -199,7 +199,7 @@ const PAGES = {
           <aside class="fiche-side reveal">
             ${profs.length ? `
             <div class="fiche-profs carousel">
-              <div class="track">${profs.map(profCard).join('')}</div>
+              <div class="track">${profs.map((p, j) => profCard(p, j, (c.photos || {})[p] || PROFS[p])).join('')}</div>
               <div class="dots"></div>
             </div>` : ''}
             <p class="fiche-note">${esc(c.note)}</p>
