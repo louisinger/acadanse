@@ -47,7 +47,7 @@ const COURSES = [
     sessions: [
       ['Modern Jazz 6/8 ans', 'Mercredi', '10h30 – 11h30', 'Anne-Sophie'],
       ['Modern Jazz 9/10 ans', 'Mercredi', '11h30 – 12h30', 'Anne-Sophie'],
-      ['Modern Jazz 11/13 ans', 'Jeudi', '18h00 – 19h00', 'Anne-Sophie'],
+      ['Modern Jazz 10/12 ans', 'Lundi', '18h00 – 19h00', 'Anne-Sophie'],
       ['Modern Jazz +14 ans', 'Jeudi', '18h00 – 19h00', 'Anne-Sophie'],
       ['Modern Jazz Adultes', 'Lundi', '20h00 – 21h15', 'Anne-Sophie'],
       ['Modern Jazz Adultes', 'Jeudi', '20h00 – 21h15', 'Anne-Sophie'],
@@ -192,7 +192,7 @@ const COURSES = [
       ['Éveil à la gym G1', 'Mercredi', '9h00 – 10h00', 'Olivia'],
       ['Éveil à la gym G2', 'Mercredi', '10h00 – 11h00', 'Olivia'],
       ['Éveil à la gym G3', 'Mercredi', '11h00 – 12h00', 'Olivia'],
-      ['Éveil à la gym G4', 'Lundi', '16h00 – 17h00', 'Olivia'],
+      ['Éveil à la gym G4', 'Lundi', '16h15 – 17h00', 'Olivia'],
     ] },
   { slug: 'gym', name: 'Gym', title: 'Gymnastique', short: 'Gym', kind: 'activite', pos: 57,
     tag: 'Force, souplesse, équilibre !',
